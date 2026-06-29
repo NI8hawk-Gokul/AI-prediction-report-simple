@@ -1,0 +1,6 @@
+.venv/
+.matplotlib/
+__pycache__/
+*.pyc
+outputs/
+sample_business_report.csv
